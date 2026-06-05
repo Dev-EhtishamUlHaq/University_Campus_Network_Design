@@ -1,4 +1,12 @@
 # University_Campus_Network_Design
+## Group Members
+
+- Ehtisham Ul Haq
+- Abuzar Ghafari
+- Safee Ullah Khan
+
+---
+#
 University Campus Network Design and Implementation using Cisco Packet Tracer
 
 This project demonstrates the design and implementation of a scalable, secure, and enterprise-level University Campus Network using Cisco Packet Tracer. The network follows a three-tier hierarchical architecture consisting of Core, Distribution, and Access layers to provide efficient communication, centralized services, and network segmentation across multiple university departments.
